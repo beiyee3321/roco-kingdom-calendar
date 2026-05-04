@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>洛克王国世界 - 活动日历</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏰</text></svg>">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <h1 class="logo">
+        <span class="logo-icon">🏰</span>
+        <span>洛克王国世界 · 活动日历</span>
+      </h1>
+      <p class="subtitle">从开服到现在，所有活动一网打尽</p>
+    </div>
+  </header>
+
+  <nav class="toolbar">
+    <div class="toolbar-inner">
+      <div class="nav-buttons">
+        <button id="btn-prev" class="nav-btn" title="上一月">◀</button>
+        <span id="current-month" class="month-label"></span>
+        <button id="btn-next" class="nav-btn" title="下一月">▶</button>
+        <button id="btn-today" class="nav-btn today-btn">📅 今天</button>
+      </div>
+      <div class="filter-group">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="开服福利">开服福利</button>
+        <button class="filter-btn" data-filter="限时活动">限时活动</button>
+        <button class="filter-btn" data-filter="版本更新">版本更新</button>
+        <button class="filter-btn" data-filter="节日活动">节日活动</button>
+        <button class="filter-btn" data-filter="精灵活动">精灵活动</button>
+      </div>
+      <div class="view-toggle">
+        <button id="btn-calendar" class="view-btn active">📅 日历</button>
+        <button id="btn-timeline" class="view-btn">📋 时间线</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main">
+    <!-- Calendar View -->
+    <section id="calendar-view" class="view-section active">
+      <div class="calendar-grid" id="calendar-grid"></div>
+    </section>
+
+    <!-- Timeline View -->
+    <section id="timeline-view" class="view-section">
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <!-- Activity Detail Modal -->
+    <div id="modal" class="modal hidden">
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>🏰 洛克王国世界活动日历 · 数据来源：官方公告与社区整理 · 仅供参考</p>
+    <p>本项目为玩家社区作品，与腾讯游戏官方无关</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
